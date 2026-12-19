@@ -2,6 +2,8 @@
 
 **A Human-Centered AI Evaluation Framework and Python Prototype**
 
+**Research and framework lead:** Aqueelah Emanuel, founder of [AQ’S CORNER LLC](https://aqscorner.com).
+
 Who Wasn't in the Room? is an exploratory human-centered AI evaluation framework designed to make participation in AI evaluation more visible.
 
 AI evaluations can tell us a great deal about model performance, security, red-team findings, benchmarks, and observed system behavior. Those results matter. But they do not always tell us who helped determine what needed to be tested in the first place.
