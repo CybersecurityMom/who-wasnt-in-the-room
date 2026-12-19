@@ -198,3 +198,11 @@ Install Matplotlib if needed:
 
 ```bash
 python3 -m pip install matplotlib
+
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I originated and directed this human-centered AI evaluation framework, formulated the participation questions, and shaped the prototype around evidence and relevant representation. AI tools assisted with refinement, implementation support and documentation. This exploratory framework is not a validated scoring system or a certification of an AI product.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
